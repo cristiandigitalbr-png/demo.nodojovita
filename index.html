@@ -317,8 +317,8 @@ h1,h2,h3,p,ul,ol,figure,dl,dd{margin:0}ul,ol{padding:0;list-style:none}a{color:i
 .location{background:#fff}
 .loc-grid{display:grid;gap:34px;align-items:center}
 /* --map-rot: giro del mapa para que la Av. Rivadavia quede horizontal (ajustable) */
-.loc-map{--map-rot:3deg;position:relative;isolation:isolate;border-radius:22px;overflow:hidden;min-height:380px;background:#dfe6f1;box-shadow:0 40px 80px -46px rgba(11,26,54,.6);border:1px solid var(--line)}
-.loc-map iframe{position:absolute;inset:-160px -80px;width:calc(100% + 160px);height:calc(100% + 320px);border:0;pointer-events:none;filter:grayscale(1) contrast(1.08) brightness(1.02);transform:rotate(var(--map-rot,3deg));transform-origin:50% 50%}
+.loc-map{--map-rot:1.2deg;position:relative;isolation:isolate;border-radius:22px;overflow:hidden;min-height:380px;background:#dfe6f1;box-shadow:0 40px 80px -46px rgba(11,26,54,.6);border:1px solid var(--line)}
+.loc-map iframe{position:absolute;inset:-160px -80px;width:calc(100% + 160px);height:calc(100% + 320px);border:0;pointer-events:none;filter:grayscale(1) contrast(1.08) brightness(1.02);transform:rotate(var(--map-rot,1.2deg));transform-origin:50% 50%}
 .loc-map .tint{position:absolute;inset:0;z-index:1;pointer-events:none;background:#2f6fe4;mix-blend-mode:color;opacity:.55}
 .loc-map .vignette{position:absolute;inset:0;z-index:2;pointer-events:none;background:
   radial-gradient(ellipse at center,transparent 40%,rgba(11,26,54,.38) 100%),
